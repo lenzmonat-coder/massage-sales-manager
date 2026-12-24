@@ -1,4 +1,4 @@
-const CACHE_NAME = "massage-sales-manager-v11-sp75";
+const CACHE_NAME = "massage-sales-manager-v14-menu-add";
 const BASE_URL = self.registration.scope;
 const APP_SHELL = [BASE_URL, `${BASE_URL}index.html`, `${BASE_URL}manifest.webmanifest`, `${BASE_URL}icon.svg`];
 
